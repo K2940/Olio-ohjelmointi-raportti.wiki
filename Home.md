@@ -23,3 +23,5 @@ Emme ottaneet minuutti minuutilta statistiikkaa. Työsuorituksemme on oppikirjam
 Yllä oleva linkki näyttää sovelluksen nopeasti kokonaisuudessaan toiminna. Testivaihe 21.4.2017 Kello 19:30  
 [Pelikuvaa](https://www.youtube.com/watch?v=ZINx-LwM81o)  
 Yllä ovela linkki näyttää sovelluksen pelikuvaa alkuvaiheessa.  
+## Keskeisiä ongelmia  
+Suurin ongelma ryhmässä oli varsinaisen ohjelmointitaidon puute. Aikaa kului todella paljon siihen, että löysimme oiken narun, mistää vetää ominaisuuksia suunnitellessa.
