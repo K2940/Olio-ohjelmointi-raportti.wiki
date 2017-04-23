@@ -15,4 +15,6 @@ Tehtävänantona oli koodata jokin ohjelma C#, XAML ja UWP:tä käyttäen.
 Lähdimme miettimään, millaista sovellusta voisimme tehdä. Emme keksineet varsinais punaista lankaa, vaan kasasimme yhteen vähän - pienesti täältä sovelluksen. Ohjelmamme on yksi kurssilla tehtävistä tunti/kotitehvävistä raskaasti muunneltuna ja käyttöympäristöön sisällytettynä.  
 Se sisältää alkuvalikon, ohjesivun, varsinaisen pelin ja tekijät. Käyttöliittymän pitäisi olla niin selkeä ettei se erillistä kuvausta tarvitse. Tästä enemmän seminaarissa.  
 ## Kaavio  
-![](https://github.com/K2940/Olio-ohjelmointi-raportti/blob/master/kaavio%20jutusta.png)
+![](https://github.com/K2940/Olio-ohjelmointi-raportti/blob/master/kaavio%20jutusta.png)  
+## Työaikaraportti  
+Emme ottaneet minuutti minuutilta statistiikkaa. Työsuorituksemme on oppikirjamainen esimerkki tehokkaasta työskentelystä paineen alla. Sisällytimme työn suunnittelun, aloituksen, kasaamisen ja päätöksen samalle viikolle. Työ valmistui viime perjantaina 21.4.2017 noin kello 20:30 illalla
