@@ -7,3 +7,8 @@ Welcome to the Olio-ohjelmointi-raportti wiki!
 Venäläinen Waltteri  
 Karusalmi Joona  
 Paakki Iikka-Matti
+
+# Johdatus  
+Tehtävänantona oli koodata jokin ohjelma C#, XAML ja UWP:tä käyttäen.
+
+## Yleiskuvaus  
