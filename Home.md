@@ -24,4 +24,6 @@ Yllä oleva linkki näyttää sovelluksen nopeasti kokonaisuudessaan toiminna. T
 [Pelikuvaa](https://www.youtube.com/watch?v=ZINx-LwM81o)  
 Yllä ovela linkki näyttää sovelluksen pelikuvaa alkuvaiheessa.  
 ## Keskeisiä ongelmia  
-Suurin ongelma ryhmässä oli varsinaisen ohjelmointitaidon puute. Aikaa kului todella paljon siihen, että löysimme oikean narun, mistä vetää ominaisuuksia suunnitellessa. Ongelmat kuitenkin selvisivät suhteellisen nopeasti hakemalla esimerkkejä ja samankaltaisia ongelmia internetistä.
+Suurin ongelma ryhmässä oli varsinaisen ohjelmointitaidon puute. Aikaa kului todella paljon siihen, että löysimme oikean narun, mistä vetää ominaisuuksia suunnitellessa. Ongelmat kuitenkin selvisivät suhteellisen nopeasti hakemalla esimerkkejä ja samankaltaisia ongelmia internetistä.  
+##Itsearviointi  
+Ryhmämme on erittäin hankala sanoa työn suorittamisesta, että kuka mitä ja milloin. Vietimme monena päivänä aikaa koulun harjoitustyöluokassa vaihdellen koodaajan roolia lennosta, kun jonkun taidot loppuivat. Muut etsivät tietoa sillä aikaa netistä ja esittivät ehdotuksia. Näin muunmuassa saimme aikaan kaksi pelihahmoa, joilla oli aluksi samat kontrollit. Myöhemmin vaihdoimme rooleja, ja hetken silmäilyn jälkeen pelihahmot tottelivat omia komentojaan yksilöllisesti.
