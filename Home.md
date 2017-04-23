@@ -24,4 +24,4 @@ Yllä oleva linkki näyttää sovelluksen nopeasti kokonaisuudessaan toiminna. T
 [Pelikuvaa](https://www.youtube.com/watch?v=ZINx-LwM81o)  
 Yllä ovela linkki näyttää sovelluksen pelikuvaa alkuvaiheessa.  
 ## Keskeisiä ongelmia  
-Suurin ongelma ryhmässä oli varsinaisen ohjelmointitaidon puute. Aikaa kului todella paljon siihen, että löysimme oiken narun, mistää vetää ominaisuuksia suunnitellessa.
+Suurin ongelma ryhmässä oli varsinaisen ohjelmointitaidon puute. Aikaa kului todella paljon siihen, että löysimme oikean narun, mistä vetää ominaisuuksia suunnitellessa. Ongelmat kuitenkin selvisivät suhteellisen nopeasti hakemalla esimerkkejä ja samankaltaisia ongelmia internetistä.
