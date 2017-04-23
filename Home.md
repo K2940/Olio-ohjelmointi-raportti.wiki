@@ -17,4 +17,7 @@ Se sisältää alkuvalikon, ohjesivun, varsinaisen pelin ja tekijät. Käyttöli
 ## Kaavio  
 ![](https://github.com/K2940/Olio-ohjelmointi-raportti/blob/master/kaavio%20jutusta.png)  
 ## Työaikaraportti  
-Emme ottaneet minuutti minuutilta statistiikkaa. Työsuorituksemme on oppikirjamainen esimerkki tehokkaasta työskentelystä paineen alla. Sisällytimme työn suunnittelun, aloituksen, kasaamisen ja päätöksen samalle viikolle. Työ valmistui viime perjantaina 21.4.2017 noin kello 20:30 illalla
+Emme ottaneet minuutti minuutilta statistiikkaa. Työsuorituksemme on oppikirjamainen esimerkki tehokkaasta työskentelystä paineen alla. Sisällytimme työn suunnittelun, aloituksen, kasaamisen ja päätöksen samalle viikolle. Työ valmistui viime perjantaina 21.4.2017 noin kello 20:30 illalla.  
+## Esittely
+[Nopea demo sisällöstä](https://www.youtube.com/watch?v=12U4t3l7opI)  
+[Pelikuvaa](https://www.youtube.com/watch?v=ZINx-LwM81o)
